@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/all-blob-reports/
+/playwright/.cache/
+
+# Auth sessions (captured fresh each run)
+.auth/
+playwright/.auth/
+
+# Generated Perma-user snapshot
+utils/data/permaUsers.json
+
+# Env (never commit real secrets; .env-example is committed with placeholders)
+.env
+.env.*
+!.env-example
+
+# OS
+.DS_Store

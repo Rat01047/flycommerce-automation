@@ -1,0 +1,12 @@
+{
+  "firstName": "Arthur",
+  "lastName": "Morgan",
+  "storeName": "Wild West Store",
+  "phone": "+1 123 456 7890",
+  "address": {
+    "street": "12 Frontier Rd",
+    "city": "Valentine",
+    "country": "United States",
+    "zip": "10001"
+  }
+}

@@ -1,0 +1,28 @@
+# ============================================================================
+#  FlyCommerce — ID-tagged coverage map (§15)
+#  '[ID] action': true  → implemented   |   false → skipped/pending
+#  Action name == the co-located POM method name; role stays implicit.
+#  CRUD-ordered within each block. Update on every new spec / test().
+# ============================================================================
+
+# ── Phase 1: Auth foundation ────────────────────────────────────────────────
+
+# Cloud app — Login (app.flycommerce.com)
+- page: 'cloud-login/cloudLogin.spec.ts'
+  features:
+    '[CL001] userLogin': true
+
+# Admin — Login
+- page: 'admin-login/adminLogin.spec.ts'
+  features:
+    '[AL001] userLogin': true
+
+# Vendor — Login
+- page: 'vendor-login/vendorLogin.spec.ts'
+  features:
+    '[VL001] userLogin': true
+
+# Customer — Login
+- page: 'customer-login/customerLogin.spec.ts'
+  features:
+    '[CUL001] userLogin': true
